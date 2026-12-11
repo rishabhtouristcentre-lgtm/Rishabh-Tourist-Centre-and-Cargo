@@ -1,0 +1,1416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rishabh Tourist Centre and Cargo | Pan-India Travel &amp; Transport Service</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-page: #f8fafc;
+      --bg-soft: #f1f5f9;
+      --surface: #ffffff;
+      --text-main: #0f172a;
+      --text-muted: #64748b;
+      --accent: #d97706;
+      --accent-hover: #b45309;
+      --accent-soft: #fef3c7;
+      --primary: #0284c7;
+      --primary-soft: #e0f2fe;
+      --border: #e2e8f0;
+      --shadow-sm: 0 4px 16px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 12px 30px rgba(15, 23, 42, 0.08);
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    .container {
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Header */
+    header {
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 76px;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-badge {
+      width: 48px;
+      height: 44px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #f59e0b, #ea580c);
+      color: #fff;
+      font-weight: 800;
+      font-size: 16px;
+      letter-spacing: 0.04em;
+      display: grid;
+      place-items: center;
+      box-shadow: 0 6px 14px rgba(217, 119, 6, 0.25);
+      flex-shrink: 0;
+    }
+
+    .brand-name {
+      font-weight: 800;
+      font-size: 17px;
+      color: var(--text-main);
+      line-height: 1.2;
+    }
+
+    .brand-sub {
+      font-size: 12px;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .pill {
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      padding: 7px 13px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-main);
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #f59e0b, #d97706);
+      color: #ffffff;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 14px;
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+      box-shadow: 0 6px 16px rgba(217, 119, 6, 0.25);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .btn-primary:hover {
+      background: linear-gradient(135deg, #d97706, #b45309);
+      transform: translateY(-1px);
+    }
+
+    .btn-book {
+      background: linear-gradient(135deg, #f59e0b, #d97706);
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 12px;
+      padding: 8px 14px;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+      transition: background 0.15s ease, transform 0.15s ease;
+      white-space: nowrap;
+    }
+
+    .btn-book:hover {
+      background: linear-gradient(135deg, #d97706, #b45309);
+      transform: translateY(-1px);
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      padding: 44px 0 72px;
+      background:
+        linear-gradient(180deg, rgba(255, 251, 235, 0.92) 0%, rgba(248, 250, 252, 0.97) 100%),
+        url('https://images.unsplash.com/photo-1587474260584-136574528ed5?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .hero-kicker {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: #92400e;
+      font-weight: 700;
+      font-size: 12px;
+      letter-spacing: 0.06em;
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+      text-transform: uppercase;
+    }
+
+    .hero h1 {
+      font-size: clamp(28px, 4.2vw, 44px);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--text-main);
+      line-height: 1.15;
+    }
+
+    .hero-rating {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 10px 16px;
+      border-radius: 14px;
+      box-shadow: var(--shadow-sm);
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    .hero-rating span {
+      color: var(--accent);
+      font-weight: 800;
+    }
+
+    /* Search Widget Card */
+    .search-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .service-tabs {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 14px;
+      margin-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .tab-btn {
+      background: var(--bg-soft);
+      border: 1px solid transparent;
+      color: var(--text-muted);
+      font-weight: 700;
+      font-size: 13px;
+      padding: 9px 15px;
+      border-radius: 999px;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.15s ease;
+    }
+
+    .tab-btn.active,
+    .tab-btn:hover {
+      background: var(--accent-soft);
+      color: #92400e;
+      border-color: #fcd34d;
+    }
+
+    .trip-types {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 16px;
+      font-size: 13px;
+    }
+
+    .radio-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-weight: 600;
+    }
+
+    .radio-group label {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+    }
+
+    .search-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr) auto;
+      gap: 12px;
+      align-items: stretch;
+    }
+
+    .field-box {
+      background: var(--bg-page);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 14px;
+      transition: border-color 0.15s ease;
+    }
+
+    .field-box:focus-within {
+      border-color: var(--accent);
+      background: #fff;
+    }
+
+    .field-label {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      letter-spacing: 0.04em;
+      margin-bottom: 4px;
+      display: block;
+    }
+
+    .field-box input,
+    .field-box select {
+      width: 100%;
+      border: none;
+      background: transparent;
+      font-family: inherit;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text-main);
+      outline: none;
+    }
+
+    .field-sub {
+      font-size: 11px;
+      color: var(--text-muted);
+      margin-top: 2px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .search-btn {
+      padding: 0 26px;
+      border-radius: 12px;
+      font-size: 15px;
+      min-height: 64px;
+    }
+
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      margin-top: 16px;
+      padding-top: 14px;
+      border-top: 1px dashed var(--border);
+      font-size: 12px;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .filter-row label {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      cursor: pointer;
+    }
+
+    .trust-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin-top: 20px;
+    }
+
+    .trust-pill {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 16px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-main);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    /* Sections */
+    section {
+      padding: 56px 0;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .section-kicker {
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 4px;
+    }
+
+    .section-title {
+      font-size: clamp(22px, 2.8vw, 30px);
+      font-weight: 800;
+      color: var(--text-main);
+      letter-spacing: -0.015em;
+    }
+
+    .view-all {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--primary);
+      background: var(--primary-soft);
+      padding: 8px 14px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    /* Cards & Grids */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .card-img-wrap {
+      position: relative;
+      height: 175px;
+      overflow: hidden;
+      background: var(--bg-soft);
+    }
+
+    .card-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .tag {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background: rgba(255, 255, 255, 0.94);
+      color: var(--text-main);
+      font-size: 11px;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 999px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    }
+
+    .tag-amber {
+      background: var(--accent-soft);
+      color: #92400e;
+    }
+
+    .card-body {
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .card-title {
+      font-size: 17px;
+      font-weight: 800;
+      margin-bottom: 6px;
+      color: var(--text-main);
+    }
+
+    .card-desc {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+      flex: 1;
+    }
+
+    .action-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-top: auto;
+      padding-top: 12px;
+      border-top: 1px solid var(--bg-soft);
+    }
+
+    .card-sublabel {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-muted);
+    }
+
+    .dest-card {
+      position: relative;
+      height: 225px;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      cursor: pointer;
+    }
+
+    .dest-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.35s ease;
+    }
+
+    .dest-card:hover img {
+      transform: scale(1.06);
+    }
+
+    .dest-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(15, 23, 42, 0.08) 30%, rgba(15, 23, 42, 0.86) 100%);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 18px;
+      color: #ffffff;
+    }
+
+    .dest-pill {
+      align-self: flex-start;
+      background: rgba(255, 255, 255, 0.22);
+      backdrop-filter: blur(6px);
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      padding: 3px 8px;
+      border-radius: 999px;
+      margin-bottom: 6px;
+    }
+
+    .dest-name {
+      font-size: 20px;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+
+    .dest-btn {
+      align-self: flex-start;
+    }
+
+    /* Cargo Highlight Banner */
+    .cargo-banner {
+      background: linear-gradient(135deg, #fffbeb 0%, #f0f9ff 100%);
+      border: 1px solid #fde68a;
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      display: grid;
+      grid-template-columns: 1.4fr 1fr;
+      gap: 24px;
+      align-items: center;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .cargo-banner img {
+      border-radius: var(--radius-md);
+      height: 230px;
+      width: 100%;
+      object-fit: cover;
+    }
+
+    /* Why Us & Reviews */
+    .why-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 22px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .why-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: var(--accent-soft);
+      color: #b45309;
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+
+    .review-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 22px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .reviewer {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .reviewer img {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    /* Footer */
+    footer {
+      background: #ffffff;
+      border-top: 1px solid var(--border);
+      padding: 52px 0 28px;
+      margin-top: 24px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr 1.3fr;
+      gap: 28px;
+      margin-bottom: 36px;
+    }
+
+    footer h4 {
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-main);
+      margin-bottom: 14px;
+    }
+
+    footer ul {
+      list-style: none;
+      display: grid;
+      gap: 9px;
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+
+    footer ul a:hover {
+      color: var(--accent);
+    }
+
+    .contact-line {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin-bottom: 10px;
+    }
+
+    .contact-line a:hover {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+
+    .newsletter-form {
+      display: flex;
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .newsletter-form input {
+      flex: 1;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 13px;
+      background: var(--bg-page);
+    }
+
+    .footer-bottom {
+      border-top: 1px solid var(--border);
+      padding-top: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    /* Toast Notification */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background: #0f172a;
+      color: #ffffff;
+      padding: 14px 20px;
+      border-radius: 12px;
+      font-size: 14px;
+      font-weight: 600;
+      box-shadow: var(--shadow-md);
+      opacity: 0;
+      transform: translateY(12px);
+      pointer-events: none;
+      transition: all 0.25s ease;
+      z-index: 999;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 1024px) {
+      .search-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .grid-4 {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .cargo-banner {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+      }
+      .grid-3,
+      .trust-strip,
+      .grid-4,
+      .search-grid,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container nav-inner">
+      <a href="#" class="brand">
+        <div class="brand-badge">RTC</div>
+        <div>
+          <div class="brand-name">Rishabh Tourist Centre and Cargo</div>
+          <div class="brand-sub">Pan-India Travel &amp; Transport · Mori Gate, Delhi</div>
+        </div>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#deals">Deals</a>
+        <a href="#states">States</a>
+        <a href="#routes">Routes</a>
+        <a href="#cars-buses">Cars &amp; Buses</a>
+        <a href="#cargo">Cargo</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:8750031717" class="btn-primary">Call 8750031717</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero & Search Box -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-top">
+        <div>
+          <span class="hero-kicker">Pan-India Service Only · All Indian States &amp; Cargo</span>
+          <h1>Every Indian journey begins with a single search.</h1>
+        </div>
+        <div class="hero-rating">
+          <span>★ 4.6/5</span> · Trusted across India by 82k+ travellers &amp; shippers
+        </div>
+      </div>
+
+      <div class="search-card">
+        <div class="service-tabs" id="serviceTabs">
+          <button class="tab-btn active" data-service="Domestic Flight">✈️ Domestic Flight</button>
+          <button class="tab-btn" data-service="Hotel">🏨 Hotel</button>
+          <button class="tab-btn" data-service="Bus">🚌 Bus</button>
+          <button class="tab-btn" data-service="India Holidays">🌴 India Holidays</button>
+          <button class="tab-btn" data-service="Car">🚗 Car</button>
+          <button class="tab-btn" data-service="Cargo & Transport">📦 Cargo &amp; Transport</button>
+        </div>
+
+        <div class="trip-types">
+          <div class="radio-group">
+            <label><input type="radio" name="trip" checked /> One Way</label>
+            <label><input type="radio" name="trip" /> Round Trip</label>
+            <label><input type="radio" name="trip" /> Multi City (Pan-India)</label>
+          </div>
+          <div style="color: var(--text-muted); font-weight: 600;">
+            Pan-India travel &amp; cargo transport from Delhi to every state.
+          </div>
+        </div>
+
+        <form id="bookingForm" class="search-grid">
+          <div class="field-box">
+            <label class="field-label" for="fromInput">From</label>
+            <input id="fromInput" type="text" value="Delhi" required />
+            <div class="field-sub">Mori Gate / Kashmere Gate / Delhi</div>
+          </div>
+
+          <div class="field-box">
+            <label class="field-label" for="toInput">To (Indian State / City)</label>
+            <input id="toInput" type="text" value="Himachal Pradesh" required />
+            <div class="field-sub">Pan-India cities &amp; states</div>
+          </div>
+
+          <div class="field-box">
+            <label class="field-label" for="departInput">Depart</label>
+            <input id="departInput" type="date" value="2026-12-11" required />
+            <div class="field-sub">Travel or dispatch date</div>
+          </div>
+
+          <div class="field-box">
+            <label class="field-label" for="returnInput">Return</label>
+            <input id="returnInput" type="date" />
+            <div class="field-sub">Optional return date</div>
+          </div>
+
+          <div class="field-box">
+            <label class="field-label" for="travellersSelect">Travellers / Load</label>
+            <select id="travellersSelect">
+              <option value="1 Traveller">1 Traveller</option>
+              <option value="Family / Group">Family / Group</option>
+              <option value="Car / Bus Charter">Car / Bus Charter</option>
+              <option value="Pan-India Cargo / Parcel">Pan-India Cargo / Parcel</option>
+            </select>
+            <div class="field-sub">Quick booking support</div>
+          </div>
+
+          <button type="submit" class="btn-primary search-btn">Book Now</button>
+        </form>
+
+        <div class="filter-row">
+          <strong style="color: var(--text-main);">Preferences:</strong>
+          <label><input type="checkbox" /> Non-Stop / Direct</label>
+          <label><input type="checkbox" checked /> Pan-India Standard</label>
+          <label><input type="checkbox" /> Group / Family</label>
+          <label><input type="checkbox" /> Senior Citizen</label>
+          <label><input type="checkbox" /> Commercial Cargo</label>
+        </div>
+      </div>
+
+      <div class="trust-strip">
+        <div class="trust-pill">🇮🇳 Pan-India Network</div>
+        <div class="trust-pill">🕒 24×7 Support</div>
+        <div class="trust-pill">⚡ Fast Assistance</div>
+        <div class="trust-pill">⭐ 4.6/5 (82k Reviews)</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Exclusive Pan-India Deals & Offers -->
+  <section id="deals">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">Pan-India Featured Services</div>
+          <h2 class="section-title">Exclusive India Deals &amp; Offers</h2>
+        </div>
+        <a href="#states" class="view-all">Explore states →</a>
+      </div>
+
+      <div class="grid-3">
+        <div class="card">
+          <div class="card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=900&q=80" alt="Himalayan Hill Tour" />
+            <span class="tag tag-amber">BEST INDIA OFFER</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Himachal &amp; Uttarakhand Hill Tour</h3>
+            <p class="card-desc">Shimla, Manali, Dharamshala, Rishikesh &amp; Nainital tour packages with comfortable hotel stays and road/bus support.</p>
+            <div class="action-row">
+              <span class="card-sublabel">North India Tour</span>
+              <button class="btn-book" onclick="openBooking('Himachal & Uttarakhand Hill Tour')">Book Now</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1542296332-2e4473faf563?auto=format&fit=crop&w=900&q=80" alt="Domestic Flight Bookings" />
+            <span class="tag">DOMESTIC FLIGHT</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Pan-India Domestic Flights</h3>
+            <p class="card-desc">Convenient domestic flight bookings connecting Delhi with Mumbai, Bengaluru, Chennai, Kolkata, Goa, Srinagar &amp; more.</p>
+            <div class="action-row">
+              <span class="card-sublabel">All Indian Airports</span>
+              <button class="btn-book" onclick="openBooking('Pan-India Domestic Flights')">Book Now</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=900&q=80" alt="Pan-India Holiday & Hotel Packages" />
+            <span class="tag tag-amber">INDIA HOLIDAY</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Custom Pan-India Holiday &amp; Hotel Stays</h3>
+            <p class="card-desc">Tailored family vacations, pilgrimage tours, heritage trips, and hotel stays across all Indian states.</p>
+            <div class="action-row">
+              <span class="card-sublabel">Custom India Packages</span>
+              <button class="btn-book" onclick="openBooking('Custom Pan-India Holiday & Hotel Stays')">Book Now</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Indian States Section -->
+  <section id="states" style="background: var(--bg-soft);">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">Pan-India Coverage</div>
+          <h2 class="section-title">Popular Indian States &amp; Destinations</h2>
+        </div>
+        <a href="tel:8750031717" class="view-all">Call 8750031717 →</a>
+      </div>
+
+      <div class="grid-4">
+        <div class="dest-card" onclick="openBooking('Himachal Pradesh')">
+          <img src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=800&q=80" alt="Himachal Pradesh" />
+          <div class="dest-overlay">
+            <span class="dest-pill">HIMACHAL PRADESH</span>
+            <div class="dest-name">Manali · Shimla · Dharamshala</div>
+            <button class="btn-book dest-btn">Book Now</button>
+          </div>
+        </div>
+
+        <div class="dest-card" onclick="openBooking('Rajasthan')">
+          <img src="https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&w=800&q=80" alt="Rajasthan" />
+          <div class="dest-overlay">
+            <span class="dest-pill">RAJASTHAN</span>
+            <div class="dest-name">Jaipur · Udaipur · Jodhpur</div>
+            <button class="btn-book dest-btn">Book Now</button>
+          </div>
+        </div>
+
+        <div class="dest-card" onclick="openBooking('Uttarakhand')">
+          <img src="https://images.unsplash.com/photo-1587474260584-136574528ed5?auto=format&fit=crop&w=800&q=80" alt="Uttarakhand" />
+          <div class="dest-overlay">
+            <span class="dest-pill">UTTARAKHAND</span>
+            <div class="dest-name">Rishikesh · Nainital · Mussoorie</div>
+            <button class="btn-book dest-btn">Book Now</button>
+          </div>
+        </div>
+
+        <div class="dest-card" onclick="openBooking('Jammu & Kashmir')">
+          <img src="https://images.unsplash.com/photo-1595815771614-ade9d652a65d?auto=format&fit=crop&w=800&q=80" alt="Jammu & Kashmir" />
+          <div class="dest-overlay">
+            <span class="dest-pill">JAMMU &amp; KASHMIR</span>
+            <div class="dest-name">Srinagar · Gulmarg · Pahalgam</div>
+            <button class="btn-book dest-btn">Book Now</button>
+          </div>
+        </div>
+
+        <div class="dest-card" onclick="openBooking('Goa')">
+          <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=800&q=80" alt="Goa" />
+          <div class="dest-overlay">
+            <span class="dest-pill">GOA</span>
+            <div class="dest-name">North &amp; South Goa</div>
+            <button class="btn-book dest-btn">Book Now</button>
+          </div>
+        </div>
+
+        <div class="dest-card" onclick="openBooking('Kerala')">
+          <img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=800&q=80" alt="Kerala" />
+          <div class="dest-overlay">
+            <span class="dest-pill">KERALA</span>
+            <div class="dest-name">Munnar · Alleppey · Kochi</div>
+            <button class="btn-book dest-btn">Book Now</button>
+          </div>
+        </div>
+
+        <div class="dest-card" onclick="openBooking('Uttar Pradesh')">
+          <img src="https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=800&q=80" alt="Uttar Pradesh" />
+          <div class="dest-overlay">
+            <span class="dest-pill">UTTAR PRADESH</span>
+            <div class="dest-name">Agra · Varanasi · Ayodhya</div>
+            <button class="btn-book dest-btn">Book Now</button>
+          </div>
+        </div>
+
+        <div class="dest-card" onclick="openBooking('Punjab & Haryana')">
+          <img src="https://images.unsplash.com/photo-1514222134-b576de5b221a?auto=format&fit=crop&w=800&q=80" alt="Punjab & Haryana" />
+          <div class="dest-overlay">
+            <span class="dest-pill">PUNJAB &amp; HARYANA</span>
+            <div class="dest-name">Amritsar · Chandigarh · Gurugram</div>
+            <button class="btn-book dest-btn">Book Now</button>
+          </div>
+        </div>
+
+        <div class="dest-card" onclick="openBooking('Maharashtra')">
+          <img src="https://images.unsplash.com/photo-1570168007204-dfb528c6958f?auto=format&fit=crop&w=800&q=80" alt="Maharashtra" />
+          <div class="dest-overlay">
+            <span class="dest-pill">MAHARASHTRA</span>
+            <div class="dest-name">Mumbai · Pune · Lonavala</div>
+            <button class="btn-book dest-btn">Book Now</button>
+          </div>
+        </div>
+
+        <div class="dest-card" onclick="openBooking('Gujarat')">
+          <img src="https://images.unsplash.com/photo-1609137144813-7d9921338f24?auto=format&fit=crop&w=800&q=80" alt="Gujarat" />
+          <div class="dest-overlay">
+            <span class="dest-pill">GUJARAT</span>
+            <div class="dest-name">Ahmedabad · Dwarka · Somnath</div>
+            <button class="btn-book dest-btn">Book Now</button>
+          </div>
+        </div>
+
+        <div class="dest-card" onclick="openBooking('Karnataka & Tamil Nadu')">
+          <img src="https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=800&q=80" alt="Karnataka & Tamil Nadu" />
+          <div class="dest-overlay">
+            <span class="dest-pill">SOUTH INDIA</span>
+            <div class="dest-name">Bengaluru · Mysuru · Chennai</div>
+            <button class="btn-book dest-btn">Book Now</button>
+          </div>
+        </div>
+
+        <div class="dest-card" onclick="openBooking('West Bengal & North East')">
+          <img src="https://images.unsplash.com/photo-1558431382-27e303142255?auto=format&fit=crop&w=800&q=80" alt="West Bengal & North East" />
+          <div class="dest-overlay">
+            <span class="dest-pill">EAST &amp; NORTH EAST</span>
+            <div class="dest-name">Kolkata · Darjeeling · Gangtok</div>
+            <button class="btn-book dest-btn">Book Now</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Popular Pan-India Routes -->
+  <section id="routes">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">Top Domestic Routes</div>
+          <h2 class="section-title">Popular Pan-India Travel &amp; Transport Routes</h2>
+        </div>
+        <a href="#bookingForm" class="view-all">Search route →</a>
+      </div>
+
+      <div class="grid-4">
+        <div class="card">
+          <div class="card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1570168007204-dfb528c6958f?auto=format&fit=crop&w=800&q=80" alt="Delhi to Mumbai" />
+            <span class="tag">INDIA ROUTE</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">New Delhi → Mumbai</h3>
+            <p class="card-desc">Daily travel &amp; transport coordination between Delhi NCR and Mumbai.</p>
+            <div class="action-row">
+              <span class="card-sublabel">DEL → BOM</span>
+              <button class="btn-book" onclick="openBooking('New Delhi to Mumbai')">Book Now</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=800&q=80" alt="Delhi to Bengaluru" />
+            <span class="tag">INDIA ROUTE</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">New Delhi → Bengaluru</h3>
+            <p class="card-desc">Reliable North-to-South travel and cargo movement across India.</p>
+            <div class="action-row">
+              <span class="card-sublabel">DEL → BLR</span>
+              <button class="btn-book" onclick="openBooking('New Delhi to Bengaluru')">Book Now</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1558431382-27e303142255?auto=format&fit=crop&w=800&q=80" alt="Delhi to Kolkata" />
+            <span class="tag">INDIA ROUTE</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">New Delhi → Kolkata</h3>
+            <p class="card-desc">Smooth travel and transport connectivity between Delhi and Eastern India.</p>
+            <div class="action-row">
+              <span class="card-sublabel">DEL → CCU</span>
+              <button class="btn-book" onclick="openBooking('New Delhi to Kolkata')">Book Now</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=800&q=80" alt="Delhi to Manali & Shimla" />
+            <span class="tag">INDIA ROUTE</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">New Delhi → Manali &amp; Shimla</h3>
+            <p class="card-desc">Frequent cabs, buses, and tour packages to Himachal hill stations.</p>
+            <div class="action-row">
+              <span class="card-sublabel">DEL → HP</span>
+              <button class="btn-book" onclick="openBooking('New Delhi to Manali & Shimla')">Book Now</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cars & Buses -->
+  <section id="cars-buses" style="background: var(--bg-soft);">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">Wheels Across India</div>
+          <h2 class="section-title">Rented Cars, Buses &amp; Hotels</h2>
+        </div>
+        <a href="tel:8750031717" class="view-all">Call to book →</a>
+      </div>
+
+      <div class="grid-3">
+        <div class="card">
+          <div class="card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=800&q=80" alt="SUV Cab" />
+            <span class="tag">SUV · SEDAN · AC</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Outstation &amp; Local Car Rental</h3>
+            <p class="card-desc">Delhi local, airport transfers &amp; multi-state Indian road trips with experienced drivers.</p>
+            <div class="action-row">
+              <span class="card-sublabel">Cars &amp; Cabs</span>
+              <button class="btn-book" onclick="openBooking('Car Rental')">Book Now</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=800&q=80" alt="Sleeper & Deluxe Bus" />
+            <span class="tag tag-amber">BUS SERVICE</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Sleeper, Seater &amp; Group Buses</h3>
+            <p class="card-desc">Comfortable bus bookings and group tours connecting Delhi with Indian states.</p>
+            <div class="action-row">
+              <span class="card-sublabel">Bus &amp; Group Coach</span>
+              <button class="btn-book" onclick="openBooking('Bus Booking')">Book Now</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1519003722824-194d4455a60c?auto=format&fit=crop&w=800&q=80" alt="Hotels & Stays" />
+            <span class="tag">HOTELS &amp; STAYS</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Recommended Hotels &amp; Resorts</h3>
+            <p class="card-desc">Comfortable stays across Delhi, Himachal, Rajasthan, Uttarakhand, Goa, Kerala &amp; more.</p>
+            <div class="action-row">
+              <span class="card-sublabel">Hotels &amp; Resorts</span>
+              <button class="btn-book" onclick="openBooking('Hotel Stay')">Book Now</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cargo & Transport Section -->
+  <section id="cargo">
+    <div class="container">
+      <div class="cargo-banner">
+        <div>
+          <span class="hero-kicker">Rishabh Tourist Centre and Cargo</span>
+          <h2 class="section-title" style="margin-bottom: 10px;">Pan-India Cargo, Parcel &amp; Transport</h2>
+          <p style="color: var(--text-muted); margin-bottom: 18px; font-size: 14px;">
+            Safe, timely, and dependable Pan-India tourist transport, group vehicle bookings, and cargo/parcel handling from <strong>01, Mori Gate, Kashmere Gate, Delhi - 06</strong>.
+          </p>
+          <div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;">
+            <button class="btn-primary" onclick="openBooking('Pan-India Cargo & Transport')">Book Now</button>
+            <a href="tel:8750031717" class="pill" style="padding: 10px 15px;">📞 8750031717</a>
+            <a href="tel:9911189149" class="pill" style="padding: 10px 15px;">📞 9911189149</a>
+            <a href="mailto:rishabhtouristcentre@gmail.com" class="pill" style="padding: 10px 15px;">✉️ rishabhtouristcentre@gmail.com</a>
+          </div>
+        </div>
+        <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=900&q=80" alt="Cargo and Transport Logistics" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Book With Us & Reviews -->
+  <section style="background: var(--bg-soft);">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">Why Book With Us</div>
+          <h2 class="section-title">Pan-India Travel &amp; Transport Booked With Confidence</h2>
+        </div>
+      </div>
+
+      <div class="grid-4" style="margin-bottom: 36px;">
+        <div class="why-card">
+          <div class="why-icon">✓</div>
+          <h3 class="card-title">Transparent Service</h3>
+          <p class="card-desc">Clear guidance across tickets, holiday packages, cabs, buses, and cargo transport.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">🛡️</div>
+          <h3 class="card-title">100% Secure</h3>
+          <p class="card-desc">Safe booking process and dependable coordination for every trip and shipment.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">24/7</div>
+          <h3 class="card-title">24×7 Support</h3>
+          <p class="card-desc">Direct phone and email assistance whenever you need updates, changes, or booking help.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">★</div>
+          <h3 class="card-title">Trusted Service</h3>
+          <p class="card-desc">Rated 4.6/5 across 82k+ reviews for friendly guidance and prompt support.</p>
+        </div>
+      </div>
+
+      <div class="grid-3">
+        <div class="review-card">
+          <p class="card-desc">"Smooth travel planning across Indian states with quick support and clear coordination from start to finish."</p>
+          <div class="reviewer">
+            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80" alt="Meera Joshi" />
+            <div>
+              <div style="font-weight: 700; font-size: 14px;">Meera Joshi</div>
+              <div style="font-size: 12px; color: var(--text-muted);">Verified Traveller</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <p class="card-desc">"Our family trip and hotel arrangements across states were handled effortlessly."</p>
+          <div class="reviewer">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80" alt="Sameer Patel" />
+            <div>
+              <div style="font-weight: 700; font-size: 14px;">Priya &amp; Sameer Patel</div>
+              <div style="font-size: 12px; color: var(--text-muted);">Holiday Guests</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <p class="card-desc">"Reliable tourist transport and cargo coordination right from Kashmere Gate whenever we need it."</p>
+          <div class="reviewer">
+            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80" alt="Aisha Khan" />
+            <div>
+              <div style="font-weight: 700; font-size: 14px;">Aisha Khan</div>
+              <div style="font-size: 12px; color: var(--text-muted);">Frequent Client</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand" style="margin-bottom: 12px;">
+            <div class="brand-badge">RTC</div>
+            <div>
+              <div class="brand-name">Rishabh Tourist Centre and Cargo</div>
+              <div class="brand-sub">Pan-India Travel &amp; Transport Service</div>
+            </div>
+          </div>
+          <p class="contact-line">
+            Your trusted Pan-India partner for domestic flights, holidays, hotels, cabs, buses, and cargo transport.
+          </p>
+        </div>
+
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#deals">Exclusive Deals</a></li>
+            <li><a href="#states">Indian States</a></li>
+            <li><a href="#routes">Popular Routes</a></li>
+            <li><a href="#cars-buses">Cars &amp; Buses</a></li>
+            <li><a href="#cargo">Cargo Services</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Pan-India Services</h4>
+          <ul>
+            <li><a href="#bookingForm">Domestic Flights</a></li>
+            <li><a href="#states">India Holiday Packages</a></li>
+            <li><a href="#cars-buses">Outstation Cabs &amp; Buses</a></li>
+            <li><a href="#cargo">Parcel &amp; Cargo Transport</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Contact Us</h4>
+          <p class="contact-line"><strong>Phone:</strong> <a href="tel:8750031717">8750031717</a>, <a href="tel:9911189149">9911189149</a></p>
+          <p class="contact-line"><strong>Email:</strong> <a href="mailto:rishabhtouristcentre@gmail.com">rishabhtouristcentre@gmail.com</a></p>
+          <p class="contact-line"><strong>Address:</strong> 01, Mori Gate, Kashmere Gate, Delhi - 06</p>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" placeholder="Enter your email for updates" required />
+            <button type="submit" class="btn-primary" style="padding: 10px 14px;">Join</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>Copyright © 2026 <strong>Rishabh Tourist Centre and Cargo</strong>. All Rights Reserved.</div>
+        <div>01, Mori Gate, Kashmere Gate, Delhi - 06 · rishabhtouristcentre@gmail.com</div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    const toastEl = document.getElementById('toast');
+    let toastTimer;
+
+    function showToast(message) {
+      toastEl.textContent = message;
+      toastEl.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toastEl.classList.remove('show');
+      }, 3400);
+    }
+
+    function openBooking(itemName) {
+      showToast(`Book Now selected for ${itemName}. Call 8750031717 or email rishabhtouristcentre@gmail.com.`);
+    }
+
+    // Service tabs
+    const tabs = document.querySelectorAll('.tab-btn');
+    let activeService = 'Domestic Flight';
+
+    tabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        tabs.forEach((t) => t.classList.remove('active'));
+        tab.classList.add('active');
+        activeService = tab.dataset.service;
+        showToast(`Switched mode to ${activeService}`);
+      });
+    });
+
+    // Search form submission
+    document.getElementById('bookingForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const fromVal = document.getElementById('fromInput').value.trim();
+      const toVal = document.getElementById('toInput').value.trim();
+      const dateVal = document.getElementById('departInput').value;
+      showToast(`Book Now: ${activeService} from ${fromVal} to ${toVal} (${dateVal})`);
+    });
+
+    // Newsletter form submission
+    document.getElementById('newsletterForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      showToast('Subscribed to Rishabh Tourist Centre and Cargo updates!');
+      e.target.reset();
+    });
+  </script>
+</body>
+</html>
